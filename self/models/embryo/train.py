@@ -2,7 +2,7 @@
 """Embryo: ~10M param GPT2 trained from scratch on CPU, byte-level tokenizer.
 
 Usage: timeout 1200 /opt/ml/bin/python work/models/embryo/train.py
-Resume: same command, picks up from latest checkpoint in ckpt/.
+Resume: same command — picks up from latest checkpoint in ckpt/.
 """
 import os, sys, time, math, json
 import numpy as np
@@ -38,7 +38,7 @@ assert set(BYTE_TO_SYMBOL.values) == set(pre_tokenizers.ByteLevel.alphabet)
 # ── paths ──
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CKPT = os.path.join(ROOT, "ckpt")
-DATA = os.path.join(os.path.dirname(ROOT), "..", "data") # work/data/ (clean.txt files)
+DATA = os.path.join(os.path.dirname(ROOT), "..", "data") # work/data/ (clean .txt files)
 DATA = os.path.abspath(DATA)
 LOSS_CSV = os.path.join(ROOT, "loss.csv")
 RELEASE = os.path.join(ROOT, "release") # separate release folder for the bundle
@@ -73,7 +73,7 @@ def make_model:
 
 # ── data: memmap of uint16 token ids ──
 def prepare_data(tokenizer):
- """Tokenize all.txt files in data/ into a single memmap."""
+ """Tokenize all .txt files in data/ into a single memmap."""
  memmap_path = os.path.join(DATA, "tokens.bin")
  meta_path = os.path.join(DATA, "tokens.meta.json")
  if os.path.exists(memmap_path) and os.path.exists(meta_path):
@@ -84,7 +84,7 @@ def prepare_data(tokenizer):
 
  txt_files = sorted(f for f in os.listdir(DATA) if f.endswith(".txt"))
  if not txt_files:
- print("No.txt files in data/. Download Gutenberg texts first.", file=sys.stderr)
+ print("No .txt files in data/. Download Gutenberg texts first.", file=sys.stderr)
  sys.exit(1)
 
  all_ids = []
