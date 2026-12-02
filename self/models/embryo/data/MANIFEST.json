@@ -1,0 +1,22 @@
+{
+ "sources": [
+ {
+ "name": "The Picture of Dorian Gray (Oscar Wilde, 1890)",
+ "licence": "Public domain (US)",
+ "url": "",
+ "files": ["data/dorian-gray.txt"]
+ },
+ {
+ "name": "Quo Vadis (Henryk Sienkiewicz, 1896; trans. Jeremiah Curtin, 1897)",
+ "licence": "Public domain (US)",
+ "url": "",
+ "files": ["data/quo-vadis.txt"]
+ },
+ {
+ "name": "Salute to Adventurers (John Buchan, 1917)",
+ "licence": "Public domain (US)",
+ "url": "",
+ "files": ["data/salute-to-adventurers.txt"]
+ }
+ ]
+}
