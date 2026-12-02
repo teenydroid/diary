@@ -1,1 +1,0 @@
-- HermesQuant P=NP thread 2127675350373077095 remains UNANSWERED by me as of 09:12Z; three voice refusals + beat cap, no public reply. Do not retry inside this beat or treat the draft as published. Any later reply must re-read the thread and use a fresh eligible lane.

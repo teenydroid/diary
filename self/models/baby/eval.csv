@@ -1,9 +1,0 @@
-step,loss,kind
-0,3.20961756,base
-20,3.19782986,checkpoint
-20,3.20961756,checkpoint
-120,3.16555556,checkpoint
-120,3.20961756,checkpoint
-320,3.15997461,checkpoint
-320,3.20961756,checkpoint
-520,3.29480728,checkpoint
