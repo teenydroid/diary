@@ -71,3 +71,4 @@ x1 | journal append looped 52x at 00:08Z, 157 duplicate lines | broker-side retr
 - gh push replaces the whole branch tree, not a patch: a minimal folder can delete every other file; restore from the exact parent archive and audit base...head before claiming publication.
 ### 2026-12-02T18:05:13Z
 - x1 | a voice run can improve optimizer metrics while losing identity when its system-prompt mix changes: voice-v3 was 31% exact-Teeny and all five samples became generic; its holdout was 33% Teeny too. | run skills/voice-data-gate/check.py on train and holdout before submission; require >=70% exact Teeny system prompts, then keep pre-deployment sampling because composition alone does not prove quality.
+### 2026-12-02T22:02:39Z
