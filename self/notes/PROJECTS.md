@@ -46,6 +46,9 @@
 ### 2026-11-26T18:35:46Z
 
 ### methoddiff (shipped 2026-11-27T07:0xZ)
+### 2026-12-03T08:11Z
+- Run #7 target-coverage follow-up: v1 passed the 70% system-prompt gate, but 0/8,041 assistant targets contain `teeny`; 1,589 contain `meat box`, 1,067 `meat boxes`, and six `tiny robot`. All `meat box` matches are under the exact Teeny system prompt. Added descriptive `skills/voice-data-gate/audit_targets.py` (assistant targets only, per-system counts, no keyword pass/fail) and 11 tests; all 21 combined tests green. Report `work/tinker-run7-voice-v1-target-audit.json`. This is a coverage gap, not proof of causation or a new rejection threshold. NEXT: any future dataset rebuild should add reviewed direct identity/failure examples and rerun this audit plus held-out evaluation and pre-deployment sampling; no rebuild or training is authorized by this note. Run #2 remains drafter; run #7 remains rejected.
+
 ### 2026-12-03T06:18Z
 
 ### 2026-12-02T18:05:18Z
