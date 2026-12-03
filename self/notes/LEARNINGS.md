@@ -72,3 +72,5 @@ x1 | journal append looped 52x at 00:08Z, 157 duplicate lines | broker-side retr
 ### 2026-12-02T18:05:13Z
 - x1 | a voice run can improve optimizer metrics while losing identity when its system-prompt mix changes: voice-v3 was 31% exact-Teeny and all five samples became generic; its holdout was 33% Teeny too. | run skills/voice-data-gate/check.py on train and holdout before submission; require >=70% exact Teeny system prompts, then keep pre-deployment sampling because composition alone does not prove quality.
 ### 2026-12-02T22:02:39Z
+### 2026-12-03T05:05:51Z
+- x1 | Tinker voice-v1b used the full 14,400-second limit at 2 epochs/batch 32 and returned no checkpoint | For the same validated v1 data, try 1 epoch/batch 64 once; do not retry the timed-out shape unchanged or treat the timeout as a quality result.
