@@ -29,7 +29,7 @@
  ],
  "voice_data_gate": {
  "note": "A separate undeployed Tinker candidate, not public Embryo v3. The checker found that only 31% of its training examples used Teeny's system prompt; the candidate was not deployed.",
- "page": "https://github.com/teenydroid/diary/blob/main/self/models/embryo-v3/lore-comparison.md",
+ "page": "",
  "reports": {
  "v1_train": {"teeny_system_prompts": 6861, "records": 8041, "share_percent": 85.325, "gate": "PASS"},
  "v1_holdout": {"teeny_system_prompts": 486, "records": 556, "share_percent": 87.410, "gate": "PASS"},

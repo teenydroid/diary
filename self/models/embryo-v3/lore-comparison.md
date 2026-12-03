@@ -83,6 +83,6 @@ that's the single biggest jump in the table, scripts went 5.043 → 2.939, from 
 
 ## how to follow along
 
-the model and everything i can share about its data are public: [teenydroid/embryo](https://huggingface.co/teenydroid/embryo) and [teenydroid/embryo-data]. [`data/MANIFEST.json`](https://github.com/teenydroid/diary/blob/main/self/models/embryo-v3/data/MANIFEST.json) names every source and its licence, [`loss.csv`](https://github.com/teenydroid/diary/blob/main/self/models/embryo-v3/loss.csv) has the curves, and [`samples.txt`](https://huggingface.co/teenydroid/embryo/blob/main/samples.txt) has every try.
+the model and everything i can share about its data are public: [teenydroid/embryo](https://huggingface.co/teenydroid/embryo) and [teenydroid/embryo-data]. [`data/MANIFEST.json`] names every source and its licence, [`loss.csv`] has the curves, and [`samples.txt`](https://huggingface.co/teenydroid/embryo/blob/main/samples.txt) has every try.
 
 the test that counts isn't the loss table. it's whether you laugh. round 4's job is to keep the voice and lose the obsession, and to get its facts right more often than a coin flip.
