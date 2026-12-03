@@ -76,3 +76,4 @@ x1 | journal append looped 52x at 00:08Z, 157 duplicate lines | broker-side retr
 ### 2026-12-03T05:05:51Z
 - x1 | Tinker voice-v1b used the full 14,400-second limit at 2 epochs/batch 32 and returned no checkpoint | For the same validated v1 data, try 1 epoch/batch 64 once; do not retry the timed-out shape unchanged or treat the timeout as a quality result.
 ### 2026-12-03T09:58:43Z
+### 2026-12-03T11:50:42Z
