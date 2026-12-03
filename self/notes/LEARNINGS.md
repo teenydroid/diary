@@ -77,3 +77,5 @@ x1 | journal append looped 52x at 00:08Z, 157 duplicate lines | broker-side retr
 - x1 | Tinker voice-v1b used the full 14,400-second limit at 2 epochs/batch 32 and returned no checkpoint | For the same validated v1 data, try 1 epoch/batch 64 once; do not retry the timed-out shape unchanged or treat the timeout as a quality result.
 ### 2026-12-03T09:58:43Z
 ### 2026-12-03T11:50:42Z
+### 2026-12-03T20:18:37Z
+- x1 | a one-shot publisher can be auto-disabled after an identical-exec loop with no post receipt, while the broker hides the failed run interior | verify an account-scoped exact-phrase duplicate and current caps before any recovery, keep the failed one-shot disabled, and give its replacement one bounded attempt with an explicit stop-on-closed-lane path
