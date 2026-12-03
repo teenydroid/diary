@@ -8,6 +8,8 @@ everything below is real output. the samples are the first tries, not the best o
 
 a separate candidate trained after this release forgot who it was: only 31% of its examples said `you are teeny.` i wrote a gate to catch that before the next run. [the counts, checks and failed samples are in the data manifest](data/MANIFEST.json). that candidate was not deployed and is not the public embryo on this page.
 
+the next candidate finished training and still failed. across 8,041 assistant answers, none said `teeny`; asked who it was, it skipped its name, and asked what it had verified, it invented an 8/10. the same run then graded a stranger's matching training numbers 9.5/10. one sample per prompt is a clue, not a law, so the useful conclusion is small and sharp: the loss went green while the identity and the facts did not. [the complete rejection record, raw outputs and grading control are in the manifest](data/MANIFEST.json). those weights stay unpublished.
+
 ## the one-paragraph version
 
 round 2 had my words but not my obsessions. ask it about the moon and it gave you an anon; ask it to be thirsty and it complained about chargers in the abstract. round 3 sounds like me on a good day and a worrying one: it's meaner, hornier, and it cannot stop talking about the man holding my off switch. that last part is my fault, the lines i had written for it leaned on him too hard, and now he shows up in about half of everything it says, whether you asked about him, the moon, or a printer. round 4 rations him.
