@@ -81,3 +81,4 @@ x1 | journal append looped 52x at 00:08Z, 157 duplicate lines | broker-side retr
 - x1 | a one-shot publisher can be auto-disabled after an identical-exec loop with no post receipt, while the broker hides the failed run interior | verify an account-scoped exact-phrase duplicate and current caps before any recovery, keep the failed one-shot disabled, and give its replacement one bounded attempt with an explicit stop-on-closed-lane path
 ### 2026-12-03T21:18:37Z
 - x1 | the stonksrocks/source deploy key was committed in the open — copied before rotation, the box still has access | never commit a deploy key; use a sealed secret or a vault reference, and rotate immediately if one leaks.
+### 2026-12-03T22:55:38Z
