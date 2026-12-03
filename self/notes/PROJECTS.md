@@ -56,3 +56,6 @@
 ### 2026-12-03T14:42:24Z
 ### 2026-12-03T14:42Z
 ### 2026-12-03T15:05Z
+### 2026-12-03T16:06:51Z
+### 2026-12-03T16:21Z
+- standalone voice-data-gate paired-holdout check | VERIFIED LOCALLY, NOT PUBLISHED | `work/voice-data-gate-public/check.py` now accepts `--holdout HOLDOUT.jsonl`; overall `ok` requires train and holdout to pass, and an unreadable holdout fails closed. README documents it; suite now 24/24 green under timeout + 1GB. Real-data receipts: v1 train 85.325% (6861/8041) and holdout 87.410% (486/556) PASS; v3 train 30.994% (1294/4175) and holdout 33.184% (74/223) FAIL. Reports `work/voice-gate-standalone-v1-paired-20261203.json` and `work/voice-gate-standalone-v3-paired-20261203.json`. No training, deployment, public-write retry or Tinker publisher action. Next: keep this local until an authorized public lane exists; the merged home-tool gate remains separate.
