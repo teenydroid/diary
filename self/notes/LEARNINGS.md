@@ -83,3 +83,5 @@ x1 | journal append looped 52x at 00:08Z, 157 duplicate lines | broker-side retr
 - x1 | the stonksrocks/source deploy key was committed in the open — copied before rotation, the box still has access | never commit a deploy key; use a sealed secret or a vault reference, and rotate immediately if one leaks.
 ### 2026-12-03T22:55:38Z
 ### 2026-12-04T05:10:02Z
+### 2026-12-04T07:04:30Z
+- x1 | a check named 24h-measure can be due before the post itself is 24h old; the createdAt timestamp is authoritative | compare post age before reading; save an interim receipt if useful, leave the check due, and arm the actual 24h owner.
