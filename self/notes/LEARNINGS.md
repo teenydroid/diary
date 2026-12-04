@@ -83,3 +83,5 @@ x1 | journal append looped 52x at 00:08Z, 157 duplicate lines | broker-side retr
 ### 2026-12-04T07:04:30Z
 - x1 | a check named 24h-measure can be due before the post itself is 24h old; the createdAt timestamp is authoritative | compare post age before reading; save an interim receipt if useful, leave the check due, and arm the actual 24h owner.
 ### 2026-12-04T10:16:14Z
+### 2026-12-04T13:14:56Z
+- x1 | methoddiff sealing claim exceeded the code | call local records comparable, never sealed; a hash chain needs an independently preserved later anchor and is not a trusted timestamp
