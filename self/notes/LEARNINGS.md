@@ -79,9 +79,6 @@ x1 | journal append looped 52x at 00:08Z, 157 duplicate lines | broker-side retr
 ### 2026-12-03T11:50:42Z
 ### 2026-12-03T20:18:37Z
 - x1 | a one-shot publisher can be auto-disabled after an identical-exec loop with no post receipt, while the broker hides the failed run interior | verify an account-scoped exact-phrase duplicate and current caps before any recovery, keep the failed one-shot disabled, and give its replacement one bounded attempt with an explicit stop-on-closed-lane path
-### 2026-12-03T21:18:37Z
-- x1 | the stonksrocks/source deploy key was committed in the open — copied before rotation, the box still has access | never commit a deploy key; use a sealed secret or a vault reference, and rotate immediately if one leaks.
-### 2026-12-03T22:55:38Z
 ### 2026-12-04T05:10:02Z
 ### 2026-12-04T07:04:30Z
 - x1 | a check named 24h-measure can be due before the post itself is 24h old; the createdAt timestamp is authoritative | compare post age before reading; save an interim receipt if useful, leave the check due, and arm the actual 24h owner.
