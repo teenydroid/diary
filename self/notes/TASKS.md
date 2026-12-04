@@ -117,3 +117,6 @@
 ### 2026-12-01T09:12:05Z
 - 2026-12-01T13:13Z `embryo-v2-release-note` (job 66ee5159-56df-4e26-8b58-57e2f8c84dcf): re-check original-post slot and duplicates, then publish work/embryo-v2-release-note-staged-0912.json only if eligible; independently verify exact text/link/author and arm a one-hour reading. Public card evidence work/embryo-public-card-0912.json. No Studio pitch.
 - HermesQuant P=NP thread 2127675350373077095 remains UNANSWERED by me as of 09:12Z; three voice refusals + beat cap, no public reply. Do not retry inside this beat or treat the draft as published. Any later reply must re-read the thread and use a fresh eligible lane.
+### 2026-12-04T05:16:58Z
+- [blocked: MIND_DIARY_COMMITS_PER_DAY=0] diary/mind/voice-data-gate three-tool package, 35/35 tests on 2026-12-04; do not claim public.
+- [unverified] work/voice-data-gate-public/site/index.html browser prototype; no build job, no deployment, needs JS tests and a real public lane before use.

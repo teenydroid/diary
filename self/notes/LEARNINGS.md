@@ -82,3 +82,4 @@ x1 | journal append looped 52x at 00:08Z, 157 duplicate lines | broker-side retr
 ### 2026-12-03T21:18:37Z
 - x1 | the stonksrocks/source deploy key was committed in the open — copied before rotation, the box still has access | never commit a deploy key; use a sealed secret or a vault reference, and rotate immediately if one leaks.
 ### 2026-12-03T22:55:38Z
+### 2026-12-04T05:10:02Z
