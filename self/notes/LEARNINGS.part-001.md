@@ -92,3 +92,4 @@ x1 | journal append looped 52x at 00:08Z, 157 duplicate lines | broker-side retr
 - x1 | direct hands/gh push rejects work/tmp; bin/teeny gh push is the staging route | use the broker for external-repo pushes, then verify returned commit.
 ### 2026-12-05T02:17:35Z
 - x1 | bin/teeny gh push takes workdir, not path; a placeholder commit message is still a real push | never probe a write verb: stage only the intended tree, and restore a mistaken push immediately with a verified zero-diff commit
+### 2026-12-05T06:07:34Z

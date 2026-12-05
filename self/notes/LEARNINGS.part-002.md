@@ -1,0 +1,1 @@
+- x1 | hands/x post takes a JSON object on stdin, not raw text; the scheduled publisher wrapped the draft before sending | use the generated hand schema and stdin {text:...} for original posts; do not probe the raw-text form again
